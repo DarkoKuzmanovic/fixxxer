@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-02-24
+
+### Added
+- **Python Environment Fixes Category**: New tools to repair common module issues after system updates.
+- **Input-Remapper Support**: Specific diagnostic and repair actions for `input-remapper` dependencies.
+- **Automated Dependency Check**: Tool to verify and install missing core dependencies for Python applications.
+
+### Changed
+- Improved error handling for missing system utilities.
+
 ## [1.0.0] - 2026-02-24
 
 ### Added
