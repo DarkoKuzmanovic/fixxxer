@@ -1,4 +1,4 @@
-# fixxxer [v1.1.0]
+# fixxxer [v1.0.0]
 
 Fixxxer is a simple TUI (Textual User Interface) tool designed to resolve common Linux glitches, specifically tailored for KDE Plasma and Arch-based systems.
 
@@ -6,7 +6,6 @@ Fixxxer is a simple TUI (Textual User Interface) tool designed to resolve common
 
 - **KDE Plasma Fixes**: Restart plasmashell and clear folder view caches.
 - **System Diagnostics**: Quick access to relevant journal logs and display system states.
-- **Python Environment Fixes**: Repair missing modules (like `pkg_resources`) and check dependencies for tools like `input-remapper`.
 - **Arch / Pacman Maintenance**: Clean package cache, remove orphaned packages, and optimize mirrors with real-time output streaming.
 - **Root-Safe Actions**: Uses `pkexec` for actions requiring elevated privileges, ensuring the TUI remains responsive.
 
